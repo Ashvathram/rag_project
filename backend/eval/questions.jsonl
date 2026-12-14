@@ -1,0 +1,38 @@
+{"q": "How long does my onboarding buddy stay with me?", "doc": "01-onboarding.md", "evidence": "first six weeks"}
+{"q": "When do I get access to production systems?", "doc": "01-onboarding.md", "evidence": "security training module"}
+{"q": "Do I need the VPN to look at robot telemetry dashboards?", "doc": "01-onboarding.md", "evidence": "robot telemetry dashboards"}
+{"q": "Which afternoon has no meetings?", "doc": "01-onboarding.md", "evidence": "Wednesday afternoons"}
+{"q": "How much can I spend on training courses without asking my manager?", "doc": "01-onboarding.md", "evidence": "400 euros"}
+{"q": "What do I need before I can get a standing desk?", "doc": "01-onboarding.md", "evidence": "ergonomic assessment"}
+{"q": "How many reviewers does a motion planner change need?", "doc": "02-deploy-process.md", "evidence": "two approving reviews"}
+{"q": "What makes the simulation tests fail a build?", "doc": "02-deploy-process.md", "evidence": "2 percent"}
+{"q": "When is the firmware branch cut each week?", "doc": "02-deploy-process.md", "evidence": "Thursday at 12:00 UTC"}
+{"q": "How long does a firmware release candidate soak on the test fleet?", "doc": "02-deploy-process.md", "evidence": "72 hours"}
+{"q": "What percentage of robots get new firmware on the first day?", "doc": "02-deploy-process.md", "evidence": "5 percent"}
+{"q": "Can backend services ship during the December freeze?", "doc": "02-deploy-process.md", "evidence": "incident commander on duty"}
+{"q": "What command rolls back a firmware release?", "doc": "02-deploy-process.md", "evidence": "fleetctl rollback"}
+{"q": "What counts as a P2 incident?", "doc": "03-incident-response.md", "evidence": "more than 20 percent"}
+{"q": "How quickly must on-call acknowledge a P1 page?", "doc": "03-incident-response.md", "evidence": "within 5 minutes"}
+{"q": "How much is the on-call allowance?", "doc": "03-incident-response.md", "evidence": "300 euros"}
+{"q": "How should I name the Slack channel for an incident?", "doc": "03-incident-response.md", "evidence": "inc-<date>-<short-name>"}
+{"q": "Why shouldn't I stop robots with a remote command during an incident?", "doc": "03-incident-response.md", "evidence": "load lifted"}
+{"q": "When is a postmortem draft due?", "doc": "03-incident-response.md", "evidence": "five business days"}
+{"q": "How was error E-4127 fixed?", "doc": "03-incident-response.md", "evidence": "1,500 milliseconds"}
+{"q": "What is the heaviest item the NW-300 can lift?", "doc": "04-robot-hardware.md", "evidence": "60 kilograms"}
+{"q": "How fast does the picker drive in aisles with people?", "doc": "04-robot-hardware.md", "evidence": "0.8 meters per second"}
+{"q": "How long does a battery charge last?", "doc": "04-robot-hardware.md", "evidence": "9 hours"}
+{"q": "When is a battery pack replaced?", "doc": "04-robot-hardware.md", "evidence": "below 80 percent"}
+{"q": "What is the part number for wheel treads?", "doc": "04-robot-hardware.md", "evidence": "NW-WT-112"}
+{"q": "What does error E-3301 mean?", "doc": "04-robot-hardware.md", "evidence": "drive motor overcurrent"}
+{"q": "What happens to telemetry when a site goes offline?", "doc": "05-data-platform.md", "evidence": "48 hours"}
+{"q": "How long is raw telemetry kept?", "doc": "05-data-platform.md", "evidence": "13 months"}
+{"q": "Are camera images uploaded to the cloud?", "doc": "05-data-platform.md", "evidence": "never sent to the cloud"}
+{"q": "Why is raw telemetry access restricted?", "doc": "05-data-platform.md", "evidence": "warehouse layout"}
+{"q": "What happens to a query that scans over a terabyte?", "doc": "05-data-platform.md", "evidence": "approved project code"}
+{"q": "How are people removed from images sent to the labelling vendor?", "doc": "05-data-platform.md", "evidence": "blurred"}
+{"q": "What must I do if a key was committed and then reverted?", "doc": "06-security.md", "evidence": "within 24 hours"}
+{"q": "Who has to approve signing a firmware image?", "doc": "06-security.md", "evidence": "two people"}
+{"q": "How soon must I report a stolen laptop?", "doc": "06-security.md", "evidence": "within one hour"}
+{"q": "How long does contractor access last?", "doc": "06-security.md", "evidence": "90 days"}
+{"q": "What is the patch deadline for a critical internet-facing vulnerability?", "doc": "06-security.md", "evidence": "within 7 days"}
+{"q": "Does an emergency security release skip the test fleet?", "doc": "06-security.md", "evidence": "skips the 72-hour"}
